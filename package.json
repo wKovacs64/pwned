@@ -70,7 +70,7 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "2.0.0",
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@types/common-tags": "1.8.4",
     "@types/debug": "4.1.13",
     "@types/node": "26.6.11",
