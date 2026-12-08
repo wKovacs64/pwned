@@ -59,7 +59,7 @@
     "prepublishOnly": "run-p --silent lint typecheck test build"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.2.0",
+    "@inquirer/prompts": "^9.0.0",
     "common-tags": "^1.8.2",
     "conf": "^16.0.0",
     "hibp": "^16.0.0",
