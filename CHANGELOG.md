@@ -1,5 +1,11 @@
 # Change Log
 
+## 15.0.0
+
+### Major Changes
+
+- [#444](https://github.com/wKovacs64/pwned/pull/444) [`760524b`](https://github.com/wKovacs64/pwned/commit/760524be3257f678c8a3609f79cecc1f6ed41bbe) Thanks [@wKovacs64](https://github.com/wKovacs64)! - Drop support for Node.js 22 as it is nearing [end-of-life](https://nodejs.org/en/about/previous-releases), making the new minimum Node.js runtime v24.15.0. Please upgrade your Node.js environment if necessary, or continue using a previous release if you are unable to upgrade your environment.
+
 ## 14.0.0
 
 ### Major Changes
